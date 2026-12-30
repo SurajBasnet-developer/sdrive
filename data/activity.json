@@ -1,0 +1,26 @@
+[
+  {
+    "id": "act-8daa1d4addd2",
+    "timestamp": "2026-12-30T16:12:18.619Z",
+    "userId": null,
+    "username": "visitor",
+    "role": "guest",
+    "action": "PAPER_DOWNLOADED",
+    "targetType": "paper",
+    "targetId": "doc-cs301-2025",
+    "details": "Downloaded \"cs-301-spring-2025-final.pdf\".",
+    "ipAddress": "127.0.0.1"
+  },
+  {
+    "id": "act-71306016ecd7",
+    "timestamp": "2026-12-30T16:12:17.398Z",
+    "userId": null,
+    "username": "system",
+    "role": "system",
+    "action": "ARCHIVE_INITIALIZED",
+    "targetType": "system",
+    "targetId": null,
+    "details": "Initialized local JSON storage with 6 categories and 6 public sample question papers.",
+    "ipAddress": "local"
+  }
+]

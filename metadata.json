@@ -1,0 +1,6 @@
+{
+  "name": "PaperVault",
+  "description": "Local file-system Question Paper Management application with PDF preview, anywhere downloads, manual authentication, role-based access, and admin controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
